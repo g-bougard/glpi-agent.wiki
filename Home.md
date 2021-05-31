@@ -1,3 +1,1 @@
-GLPI Agent wiki for experimental features
-
-![My Unicorn](https://github.com/unicorn.png)
+![GLPI Agent](https://raw.githubusercontent.com/wiki/g-bougard/glpi-agent/logo.png) GLPI Agent wiki for experimental features
